@@ -422,9 +422,9 @@ export default function VelocityMotorsLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-6 italic">
-                  "Experiência incrível! A equipe da Velocity Motors é
+                  &quot;Experiência incrível! A equipe da Velocity Motors é
                   extremamente profissional e me ajudou a encontrar o carro dos
-                  meus sonhos."
+                  meus sonhos.&quot;
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full flex items-center justify-center mr-4">
@@ -451,8 +451,9 @@ export default function VelocityMotorsLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-6 italic">
-                  "Atendimento excepcional e carros impecáveis. O test drive foi
-                  uma experiência única que me convenceu na hora."
+                  &quot;Atendimento excepcional e carros impecáveis. O test
+                  drive foi uma experiência única que me convenceu na
+                  hora.&quot;
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full flex items-center justify-center mr-4">
@@ -477,8 +478,8 @@ export default function VelocityMotorsLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-6 italic">
-                  "Comprei meu terceiro carro aqui. A confiança e qualidade da
-                  Velocity Motors são incomparáveis no mercado."
+                  &quot;Comprei meu terceiro carro aqui. A confiança e qualidade
+                  da Velocity Motors são incomparáveis no mercado.&quot;
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full flex items-center justify-center mr-4">
